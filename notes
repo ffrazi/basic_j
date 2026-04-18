@@ -1,0 +1,8 @@
+| DSA Concept         | Uses         |
+| ------------------- | ------------ |
+| Recursion           | Stack        |
+| DFS                 | Stack        |
+| BFS                 | Heap + Queue |
+| Arrays              | Heap         |
+| DP table            | Heap         |
+| Call stack overflow | Stack        |
